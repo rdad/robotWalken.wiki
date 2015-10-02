@@ -1,12 +1,12 @@
-##Move
+## Move
 
-> this.move(_direction_);
+> This.move ( _direction_ ) ;
 
-Cette action permet de déplacer le robot dans  une direction spécifique.
+This action moves the robot in a specific direction.
 
-**Cette action est unique. Si vous appelez plusieurs fois Move, seule la premiére sera prise en compte**
+** This action is unique. If you call several times Move , only the first will be taken into account **
 
-_direction _: indique la direction de déplacement du robot. Vous devez utiliser l'une des constante suivante : 
+_direction _: indicates the direction of robot movement . You must use one of the following constant :
 
 * UP
 * DOWN
