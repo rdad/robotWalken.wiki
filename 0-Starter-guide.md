@@ -27,14 +27,15 @@ The best architecture for your Robot to use a _closure _. The methods _init _and
 
 Your robot must always have the following form:
 
-`(function () {`
-`robby var = new Robot ('Robby', 1, 'rdad');`
-`robby.init = function () {`
-`}`
-`robby.update = function () {`
-`}`
-`robotWalken.add_participation (robby);`
-`}) ();`
+    (function () {
+      robby var = new Robot ('Robby', 1, 'rdad');
+      robby.init = function () {
+    }
+    robby.update = function () {
+    }
+    robotWalken.add_participation (robby);
+    }) ();
+
 
 
 ### Init method
