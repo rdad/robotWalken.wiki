@@ -2,7 +2,7 @@
 
 Your robot must be placed in the 'robots' folder to the root of the project. It must have a unique name formatted as this:
 
-> Robot 1.js
+> Robot-1.js
 
 The number 1 is the robot's personal id.
 
